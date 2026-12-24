@@ -31,7 +31,7 @@
       <section class="legal-content section-pane">
         <div class="container legal-container">
           <h1>プライバシーポリシー</h1>
-          <p class="legal-updated">最終更新日: 2026年2月27日</p>
+          <p class="legal-updated">最終更新日: 2026年12月24日</p>
 
           <p>Masaya Sakai（以下「開発者」）は、モバイルアプリケーション「Setory」（以下「本アプリ」）におけるユーザーの個人情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」）を定めます。</p>
 
@@ -53,12 +53,26 @@
             <li>クラッシュ・エラーに関する情報</li>
             <li>おおよその地域情報（国・地域レベル）</li>
           </ul>
-          <p>これらの情報は統計的に処理され、個人を特定する目的では使用されません。</p>
+          <p>これらの情報は統計的に処理され、個人を特定する目的では使用されません。ライブの記録内容や写真、自動入力で入力した文章などの個人情報は送信されません。</p>
+
+          <h3>1-3. 機能利用時に一時的に送信される情報</h3>
+          <p>以下の機能を利用する際、機能提供のため一時的に外部サービスへ情報を送信する場合があります。これらの機能を使わず、手入力だけで記録することもできます。</p>
+          <ul>
+            <li><strong>写真やメモからの自動入力（Apple Private Cloud Compute）</strong>：対応するiPhoneで写真を選択すると、端末上で文字認識を開始します。「読み取る」または「もう一度」を押すと、下書きの作成に必要な以下の情報を Apple の Private Cloud Compute（PCC）に送信します（最初の応答が一定時間届かない場合、同じ内容を1回だけ自動的に再送します）。
+              <ul>
+                <li>選択した写真と、写真から認識した文字</li>
+                <li>入力または貼り付けた文章</li>
+                <li>「昨日」などの日付を判断するための当日の日付と曜日</li>
+              </ul>
+              Apple の説明では、PCC に送信された情報は依頼への回答にのみ使用され、処理完了後に保存されることはなく、Apple も内容にアクセスできません。アーティスト名や会場名の表記、同じ公演の記録の有無の照合は端末上で行い、照合用の過去の記録を PCC に送信することはありません。自動入力の利用は利用状況データの送信設定とは独立しています。チケットや予約メールに含まれる氏名や受付番号など、送信したくない情報はあらかじめ写真や文章から除いてください。
+            </li>
+            <li><strong>Apple Music との連携</strong>：写真から読み取った曲名やアーティスト名のうち過去の記録にないものは、読み間違いを補正するため Apple Music で検索します（曲名を調べるときはアーティスト名も送信します。写真や文章は送信しません。Apple Music の利用を許可済みの場合のみ行います）。また、アクセスを許可すると、アーティスト画像やジャケット画像を取得するためアーティスト名と曲名を Apple Music に送信します。</li>
+          </ul>
 
           <h2>2. 情報の利用目的</h2>
           <p>端末内に保存された情報は、以下の目的のために利用されます。</p>
           <ul>
-            <li>本アプリの機能の提供（記録の表示、検索、統計の算出など）</li>
+            <li>本アプリの機能の提供（記録の表示、検索、統計の算出、写真やメモからの自動入力、Apple Music連携など）</li>
             <li>ユーザー体験の向上</li>
           </ul>
 
@@ -77,6 +91,15 @@
             </li>
             <li>Apple iCloud（Apple Inc.）：データの同期・バックアップ
               <br>プライバシーポリシー: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noreferrer">https://www.apple.com/legal/privacy/</a>
+            </li>
+            <li>Apple Private Cloud Compute（Apple Inc.）：写真やメモからの自動入力の下書き処理
+              <br>概要・セキュリティ設計: <a href="https://security.apple.com/blog/private-cloud-compute/" target="_blank" rel="noreferrer">https://security.apple.com/blog/private-cloud-compute/</a>
+            </li>
+            <li>Apple Music / MusicKit（Apple Inc.）：曲名・アーティスト名の補正、画像取得およびプレイリスト作成
+              <br>プライバシーポリシー: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noreferrer">https://www.apple.com/legal/privacy/</a>
+            </li>
+            <li>RevenueCat（RevenueCat, Inc.）：アプリ内課金の管理および購入状態の検証
+              <br>プライバシーポリシー: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noreferrer">https://www.revenuecat.com/privacy</a>
             </li>
             <li>アプリストア（Apple App Store / Google Play Store）：アプリの配信およびアプリ内課金の処理</li>
           </ul>
@@ -103,7 +126,7 @@
           <p>ユーザーは、以下の権利を有します。</p>
           <ul>
             <li>端末内およびiCloud上の本アプリのデータを、端末の設定やアプリの機能を通じて確認・削除すること</li>
-            <li>Firebase Analytics によるデータ収集を、端末の設定からオプトアウトすること</li>
+            <li>Firebase Analytics によるデータ収集を、アプリ内のプライバシー設定からオプトアウトすること</li>
             <li>アプリを削除することで、端末内のデータを完全に消去すること</li>
           </ul>
 
